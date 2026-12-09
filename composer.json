@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-notification-demo",
   "description": "Demo of symfony-notification: notifications sent on request, a reminder once per window, and the teams of symfony-user-demo telling their members",
-  "version": "2.0.40",
+  "version": "2.0.41",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -18,7 +18,7 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=31.1.0",
+    "wexample/symfony-loader": ">=31.2.0",
     "wexample/symfony-design-system": ">=56.0.0",
     "wexample/symfony-notification": ">=2.2.0",
     "wexample/symfony-notification-ds": ">=2.0.8",
