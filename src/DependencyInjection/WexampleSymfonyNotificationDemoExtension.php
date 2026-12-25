@@ -34,16 +34,6 @@ class WexampleSymfonyNotificationDemoExtension extends AbstractWexampleSymfonyEx
         $container->prependExtensionConfig('wexample_symfony_notification', ['categories' => $categories]);
     }
 
-    public function load(
-        array $configs,
-        ContainerBuilder $container
-    ): void {
-        $this->loadConfig(
-            __DIR__,
-            $container
-        );
-    }
-
     private function category(string $key, string $group, string $level, ?string $route = null): array
     {
         return [
