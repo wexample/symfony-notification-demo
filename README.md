@@ -1,6 +1,6 @@
 # symfony-notification-demo
 
-Version: 3.0.1
+Version: 3.0.2
 
 Demo of symfony-notification: notifications sent on request, a reminder once per window, and the teams of symfony-user-demo telling their members
 
